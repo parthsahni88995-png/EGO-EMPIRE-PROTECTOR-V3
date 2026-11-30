@@ -1,8 +1,23 @@
 {
   "name": "ego-empire-protector-v3",
-  "version": "1.0.0",
+  "version": "3.0.0",
+  "description": "EGO EMPIRE Protector V3 - premium loadstring page with cached script delivery",
+  "private": true,
   "type": "module",
+  "main": "server.js",
   "scripts": {
-    "start": "node server.js"
-  }
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node --check server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "ego-empire",
+    "roblox",
+    "loadstring"
+  ],
+  "author": "13_Parth",
+  "license": "UNLICENSED"
 }
