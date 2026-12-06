@@ -1,22 +1,30 @@
 {
   "name": "ego-empire-protector-v3",
-  "version": "3.0.0",
-  "description": "EGO EMPIRE Protector V3 - premium loadstring page with cached script delivery",
+  "version": "3.1.0",
+  "description": "EGO EMPIRE Protector V3 - premium loadstring page with cached script delivery, fast and secure",
   "private": true,
   "type": "module",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
+    "prestart": "npm run check",
     "dev": "node --watch server.js",
-    "check": "node --check server.js"
+    "check": "node --check server.js",
+    "test": "node --check server.js && echo \"Syntax OK\"",
+    "clean": "npm cache clean --force"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
   },
   "keywords": [
     "ego-empire",
     "roblox",
-    "loadstring"
+    "loadstring",
+    "lua",
+    "script-hub",
+    "protector",
+    "nodejs"
   ],
   "author": "13_Parth",
   "license": "UNLICENSED"
