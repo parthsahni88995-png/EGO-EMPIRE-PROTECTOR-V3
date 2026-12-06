@@ -1,22 +1,30 @@
 {
   "name": "ego-empire-protector-v3",
-  "version": "3.1.0",
-  "description": "EGO EMPIRE Protector V3 - premium loadstring page with cached script delivery, fast and secure",
+  "version": "3.2.0",
+  "displayName": "EGO EMPIRE PROTECTOR V3",
+  "description": "EGO EMPIRE Protector V3 - premium aura loadstring page with cached script delivery, stale fallback, rate limit and security headers. Zero dependencies, fast and secure.",
   "private": true,
   "type": "module",
   "main": "server.js",
+  "files": [
+    "server.js"
+  ],
+  "sideEffects": false,
   "scripts": {
     "start": "node server.js",
     "prestart": "npm run check",
     "dev": "node --watch server.js",
     "check": "node --check server.js",
     "test": "node --check server.js && echo \"Syntax OK\"",
+    "health": "node -e \"fetch('http://localhost:'+(process.env.PORT||3000)+'/health').then(r=>r.text()).then(console.log).catch(e=>{console.error('Server down:',e.message);process.exit(1)})\"",
+    "loadtest": "node -e \"fetch('http://localhost:'+(process.env.PORT||3000)+'/load',{headers:{accept:'*/*'}}).then(async r=>{console.log('Status:',r.status);console.log((await r.text()).slice(0,200))}).catch(e=>{console.error('Load failed:',e.message);process.exit(1)})\"",
     "clean": "npm cache clean --force"
   },
   "engines": {
     "node": ">=18.0.0",
     "npm": ">=9.0.0"
   },
+  "engineStrict": true,
   "keywords": [
     "ego-empire",
     "roblox",
@@ -24,7 +32,10 @@
     "lua",
     "script-hub",
     "protector",
-    "nodejs"
+    "premium",
+    "aura",
+    "nodejs",
+    "zero-dependency"
   ],
   "author": "13_Parth",
   "license": "UNLICENSED"
