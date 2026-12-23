@@ -1,8 +1,8 @@
 {
-  "name": "ego-empire-protector-v3",
+  "name": "valhalla-protector-v3",
   "version": "3.2.0",
-  "displayName": "EGO EMPIRE PROTECTOR V3",
-  "description": "EGO EMPIRE Protector V3 - premium aura loadstring page with cached script delivery, stale fallback, rate limit and security headers. Zero dependencies, fast and secure.",
+  "displayName": "VALHALLA PROTECTOR V3",
+  "description": "VALHALLA Protector V3 - premium aura loadstring page with cached script delivery, stale fallback, rate limit and security headers. Zero dependencies, fast and secure.",
   "private": true,
   "type": "module",
   "main": "server.js",
@@ -26,7 +26,7 @@
   },
   "engineStrict": true,
   "keywords": [
-    "ego-empire",
+    "valhalla",
     "roblox",
     "loadstring",
     "lua",
